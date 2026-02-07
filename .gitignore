@@ -1,0 +1,13 @@
+# ビルド生成物の除外
+build/
+bin/
+obj/
+
+# 一時ファイル・ドキュメントの除外
+*.html
+*.txt
+*.clean
+
+# OS特有のファイル
+.DS_Store
+Thumbs.db
