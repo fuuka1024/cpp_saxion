@@ -18,7 +18,7 @@ struct Dictionary {
   bool contains(std::string key);
   std::string get(std::string key);
   size_t size();
-  std::string key(int index);
+  std::string key(size_t index);
 };
 
 #endif
